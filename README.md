@@ -44,8 +44,9 @@ mvn test
 
 | Integrante | Aporte |
 |---|---|
-| Integrante 1 | Python: repositorio inicial, refactorizacion y TDD |
-| Integrante 2 | Python: principios SOLID |
-| Integrante 3 | Java: proyecto Maven y refactorizacion |
-| Integrante 4 | Java: TDD |
-| Integrante 5 | Java: principios SOLID |
+| Patrick | Python: repositorio inicial, refactorizacion y TDD |
+| Piero | Python: principios SOLID |
+| Elena | Java: proyecto Maven y refactorizacion |
+| Claudia | Java: TDD (fases Red y Green) |
+| Marco | Java: TDD (fase Refactor) y union a main |
+| Sadith | Java: principios SOLID |
