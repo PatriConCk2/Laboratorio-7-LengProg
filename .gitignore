@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Java / Maven
+target/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+nbactions.xml
