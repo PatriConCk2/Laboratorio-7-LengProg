@@ -2,7 +2,6 @@
 
 import math
 
-
 def validar_medidas(*medidas):
     """Lanza ValueError si alguna medida no es mayor que cero."""
     for medida in medidas:
